@@ -86,6 +86,7 @@
 - [Free Podcast Transcription](https://freepodcasttranscription.com) - Runs locally in your browser.
 - [Gladia](https://www.gladia.io) - Transcription with real-time processing.
 - [Whisper-Web](https://github.com/PierreMesure/whisper-web) - Local transcription using WebGPU, with optimised fine-tuned models for several languages. (FOSS)
+- [Clipalio](https://clipalio.com/en/tools/auto-subtitles/) - Video editor with automatic subtitles that run Whisper (tiny, base and small models) in the browser, then export SRT or VTT or burn the text into the video.
 
 ### Self-hosted
 
